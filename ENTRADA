@@ -1,0 +1,91 @@
+MiPagina/
+│── index.html
+└── style.css
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>👋 Hola, soy Kenner</h1>
+        <p>Bienvenido a aprendiendo a usar el virtual dj .</p>
+        <p>Desarrollador web en aprendizaje 💻</p>
+
+        <a href="https://github.com/TU-USUARIO" target="_blank">
+            <button>Ver mi GitHub</button>
+        </a>
+    </div>
+
+</body>
+</html>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.contenedor{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+h1{
+    color:#1e3c72;
+    margin-bottom:15px;
+}
+
+p{
+    margin:10px 0;
+    color:#444;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    border-radius:10px;
+    background:#1e3c72;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#2a5298;
+    transform:scale(1.05);
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendiendo VirtualDJ</title>
+</head>
+<body>
+
+    <h1>🎧 Bienvenido a Aprendiendo VirtualDJ</h1>
+
+    <button onclick="preguntar()">Entrar</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
